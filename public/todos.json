@@ -1,0 +1,17 @@
+[
+  {
+    "id": 1,
+    "text": "Learn React Hooks",
+    "completed": false
+  },
+  {
+    "id": 2,
+    "text": "Build a Todo App",
+    "completed": true
+  },
+  {
+    "id": 3,
+    "text": "Deploy to Production",
+    "completed": false
+  }
+]
